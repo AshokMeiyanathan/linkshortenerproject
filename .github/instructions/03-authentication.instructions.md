@@ -1,3 +1,6 @@
+---
+description: Read this before implementing or authentication-related features in the project
+---
 # Authentication with Clerk
 
 ## Overview
