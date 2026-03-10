@@ -8,7 +8,6 @@ import {
 } from "@/components/ui/card";
 import {
   Link2,
-  BarChart3,
   Shield,
   Zap,
   Globe,
@@ -22,12 +21,6 @@ const features = [
     title: "Shorten Any URL",
     description:
       "Transform long, unwieldy URLs into clean, memorable short links in seconds.",
-  },
-  {
-    icon: BarChart3,
-    title: "Track Clicks",
-    description:
-      "Monitor how your links perform with real-time click analytics and insights.",
   },
   {
     icon: Shield,
@@ -68,8 +61,8 @@ const steps = [
   },
   {
     step: "3",
-    title: "Share & track",
-    description: "Share your link and monitor its performance over time.",
+    title: "Share anywhere",
+    description: "Share your link anywhere—social media, email, or messages.",
   },
 ];
 
@@ -87,8 +80,8 @@ export default function Home() {
           <span className="text-primary">amplify your reach</span>
         </h1>
         <p className="max-w-xl text-lg text-muted-foreground">
-          Create short, memorable links in seconds. Track clicks, manage all
-          your URLs in one place, and share smarter.
+          Create short, memorable links in seconds. Manage all your URLs in one
+          place and share smarter.
         </p>
         <div className="flex flex-col gap-3 sm:flex-row">
           <SignedOut>
@@ -117,7 +110,7 @@ export default function Home() {
               Everything you need to manage your links
             </h2>
             <p className="mt-3 text-muted-foreground">
-              Powerful features to help you shorten, share, and track your URLs
+              Powerful features to help you shorten and share your URLs
               effortlessly.
             </p>
           </div>
@@ -167,8 +160,8 @@ export default function Home() {
             Start shortening your links today
           </h2>
           <p className="mb-8 text-primary-foreground/80">
-            Join thousands of users who trust Link Shortener to manage and track
-            their links.
+            Join thousands of users who trust Link Shortener to manage their
+            links.
           </p>
           <SignedOut>
             <SignUpButton mode="modal">

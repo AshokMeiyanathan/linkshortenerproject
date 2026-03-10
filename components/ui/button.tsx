@@ -1,3 +1,7 @@
+/**
+ * Button component with multiple style variants and sizes.
+ * Built on shadcn/ui with Radix UI Slot for composition.
+ */
 import * as React from "react"
 import { Slot } from "@radix-ui/react-slot"
 import { cva, type VariantProps } from "class-variance-authority"
